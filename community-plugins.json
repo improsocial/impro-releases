@@ -103,5 +103,12 @@
     "author": "7778777.online",
     "description": "Find an account from a description like \"guy whose pfp is wearing a hat and who posts about bicycles\". Your own LLM endpoint (Ollama / OpenAI-compatible) plans searches, checks profile pictures with vision, and ranks candidates.",
     "repo": "tangled:7778777.online/impro-who-is"
+  },
+  {
+    "id": "auto-alt-text",
+    "name": "Auto Alt Text",
+    "author": "dave-9000ish",
+    "description": "Drafts image alt text in the Impro composer using an OpenAI-compatible or Gemini vision endpoint.",
+    "repo": "dave-9000ish/impro-auto-alt-text"
   }
 ]
